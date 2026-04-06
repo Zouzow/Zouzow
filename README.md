@@ -23,10 +23,10 @@ More about me :
 - 🇫🇷 French
 - 🧍‍♂️ He/Him
 - 🍃 19 yo student
-- 💻 Studying Informatic
+- 💻 Studying Computer Science
 - ✨ Love to learn!
 
-I'm currently trying to learn a lot about informatic and other subjects!
+I'm currently trying to learn a lot about computer science and other subjects!
 I'm a curious person and, a complete begginer on Github, so don't mind talking to me!
 
 To **contact me**, use my student mail right here : enzo.bermond@etu.unice.fr
