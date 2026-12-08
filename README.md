@@ -3,7 +3,7 @@
 Plus à propos de moi :
 - 🇫🇷 Français
 - 🧍‍♂️ Il/Lui
-- 🍃 Étudiant de 19 ans
+- 🍃 Étudiant de 20 ans
 - 💻 Études d'informatique
 - ✨ Adore apprendre!
 
@@ -22,7 +22,7 @@ Bonne journée ;)
 More about me :
 - 🇫🇷 French
 - 🧍‍♂️ He/Him
-- 🍃 19 yo student
+- 🍃 20 yo student
 - 💻 Studying Computer Science
 - ✨ Love to learn!
 
